@@ -1,0 +1,12 @@
+{
+  "name": "model-router",
+  "displayName": "Smart Model Router",
+  "version": "1.3.0",
+  "description": "Universal Smart Model & Plugin Router for Antigravity: pre-flight /smartwork routing (Hydrogen, Carbon, Neon, Orchestrator), plugin/command matching, beginner-proof /compact nudges, and zero-loss Fresh-Chat Handoffs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Scan all my active projects and recommend the best model for each one right now",
+    "Prepare a fresh-chat handoff for this project so I can continue in a clean conversation",
+    "Break down the upcoming roadmap for this repo and assign the most quota-efficient model to each step"
+  ]
+}
